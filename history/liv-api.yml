@@ -1,7 +1,7 @@
 url: https://chat.mystden.dev/api/gateway/bot
-status: up
-code: 401
-responseTime: 570
-lastUpdated: 2026-12-23T02:59:36.708Z
+status: down
+code: 502
+responseTime: 3321
+lastUpdated: 2026-12-24T01:43:53.567Z
 startTime: 2026-11-02T11:10:14.620Z
 generator: Upptime <https://github.com/upptime/upptime>
